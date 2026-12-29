@@ -33,6 +33,12 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
 
+def lib_fixup_system_suffix(lib: str, partition: str, *args, **kwargs):
+    # Android 17 QPR2 splits libaudiofoundation: the plain name is vendor-only,
+    # system and system_ext code must link libaudiofoundation_system.
+    return f'{lib}_system' if partition in ('system', 'system_ext', 'product') else None
+
+
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     (
@@ -41,6 +47,7 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.hardware.wifidisplaysession@1.0',
         'vendor.qti.imsrtpservice@3.0',
     ): lib_fixup_vendor_suffix,
+    ('libaudiofoundation',): lib_fixup_system_suffix,
 }
 
 blob_fixups: blob_fixups_user_type = {
