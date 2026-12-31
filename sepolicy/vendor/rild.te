@@ -1,0 +1,2 @@
+# The modem service looks for files under /cache, which this device does not have.
+dontaudit rild cache_file:lnk_file read;
