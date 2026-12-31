@@ -9,4 +9,8 @@
           vibrator is capable of subtle vibrations -->
      <bool name="config_vibrateOnIconAnimation">true</bool>
 
+     <!-- Show the volume dialog on the left, next to the volume keys.
+          Value 19 corresponds to LEFT|CENTER_VERTICAL. -->
+     <integer name="volume_dialog_gravity">19</integer>
+
 </resources>
