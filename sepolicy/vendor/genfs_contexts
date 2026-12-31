@@ -1,2 +1,5 @@
 # Motor
 genfscon sysfs /class/motor    u:object_r:sysfs_motor:s0
+
+# Wakeup
+genfscon sysfs /devices/platform/soc/171c0000.slim/tavil-slim-pgd/wakeup    u:object_r:sysfs_wakeup:s0
