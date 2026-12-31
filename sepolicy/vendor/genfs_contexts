@@ -3,3 +3,6 @@ genfscon sysfs /class/motor    u:object_r:sysfs_motor:s0
 
 # Wakeup
 genfscon sysfs /devices/platform/soc/171c0000.slim/tavil-slim-pgd/wakeup    u:object_r:sysfs_wakeup:s0
+
+# Device tree
+genfscon sysfs /firmware/devicetree/base/model    u:object_r:vendor_sysfs_dt_model:s0

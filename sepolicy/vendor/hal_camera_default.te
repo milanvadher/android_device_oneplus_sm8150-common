@@ -1,0 +1,1 @@
+allow hal_camera_default vendor_sysfs_dt_model:file r_file_perms;
