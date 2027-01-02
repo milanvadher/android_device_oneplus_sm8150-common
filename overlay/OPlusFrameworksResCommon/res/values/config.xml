@@ -127,4 +127,11 @@
         <item>org.lineageos.settings.device.KeyHandler</item>
     </string-array>
 
+    <!-- Report Warp charging to BatteryService, so the lock screen says "Charging rapidly".
+         The kernel sets fast_charge to 1 while Warp is active; the charger reports no
+         maximum current, so the default wattage check always sees slow charging. -->
+    <string-array name="config_oemFastChargerStatusPaths" translatable="false">
+        <item>/sys/devices/virtual/oplus_chg/battery/fast_charge;1</item>
+    </string-array>
+
 </resources>

@@ -1,0 +1,3 @@
+# Read the Warp charging status for config_oemFastChargerStatusPaths
+allow system_server vendor_sysfs_usb_supply:dir search;
+allow system_server vendor_sysfs_fastchg:file r_file_perms;
